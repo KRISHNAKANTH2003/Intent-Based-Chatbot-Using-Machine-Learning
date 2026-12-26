@@ -114,7 +114,7 @@ Open the chatbot notebook and execute the cells.
 
 ## 👨‍💻 Author
 
-**Krishnakanth Anbarasa**
+**Krishnakanth Anbarasan**
 
 GitHub: [KRISHNAKANTH2003](https://github.com/KRISHNAKANTH2003)
 
